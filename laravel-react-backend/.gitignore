@@ -1,0 +1,13 @@
+/vendor
+/node_modules
+.env
+.env.backup
+/public/storage
+/public/hot
+/storage/*.key
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+.idea
+.vscode
